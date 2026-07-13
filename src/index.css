@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Prevent iOS double-tap zoom on the keypad and rubber-band overscroll */
+html {
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+}
+
+button {
+  touch-action: manipulation;
+}
